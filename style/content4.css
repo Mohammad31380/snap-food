@@ -1,0 +1,95 @@
+#content4 {
+    display: none;
+    background-color: #F9FAFB;
+    /* border: 1px solid red; */
+}
+#content4 > .botHeader {
+    /* border: 1px solid red; */
+    /* height: 70px; */
+    overflow-x: auto;
+    margin-top: 20px;
+    padding: 0 40px;
+}
+#content4 > .botHeader > .botHeaderContainer {
+    /* border: 1px solid red; */
+    width: 100%;
+    min-width: 880px;
+    height: 70px;
+    /* padding: 0px 40px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#content4 > .botHeader > .botHeaderContainer > div {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 30px;
+    font-size: 12px;
+    color: rgb(83, 86, 92);
+    cursor: pointer;
+}
+#content4 > .botHeader  img {
+    width: 40px
+}
+#content4 > .container {
+    width: 90%;
+    /* min-width: 1280px; */
+    /* height: 100vh; */
+    display: flex;
+    gap: 10px;
+    /* border: 1px solid red; */
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 100px auto;
+}
+#content4 > .container > .searchedItem {
+    width: 240px;
+    height: 270px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    font-family: iranSans;
+    cursor: pointer;
+    padding: 10px 0;
+}
+#content4 > .container > .searchedItem > img {
+    width: 140px;
+    border-radius: 10px;
+}
+#content4 > .container > .searchedItem > div > img {
+    width: 15px;
+    border-radius: 10px;
+}
+#content4 > .container > .searchedItem > .span1 {
+    font-size: 10px;
+}
+#content4 > .container > .searchedItem > .span2 {
+    font-size: 10px;
+}
+#content4 > .container > .searchedItem  .span3 {
+    font-size: 10px;
+}
+#content4 > .container > .searchedItem  .span4 {
+    font-size: 10px;
+}
+#content4 > .container > .searchedItem  .span5 {
+    width: 180px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+#content4 > .container > .searchedItem  .span6 {
+    font-size: 12px;
+    color: var(--pink);
+    padding: 6px;
+    background-color: rgba(222, 91, 163, 0.281);
+    border-radius: 4px;
+}
+#content4 > .container > .searchedItem  .span7 {
+    font-size: 14px;
+}

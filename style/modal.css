@@ -1,0 +1,961 @@
+.modalBg {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: rgba(122, 119, 119, 0.5);
+    display: none;
+}
+                                                     /*ITEMDETAIL MODAL */ 
+.itemDetailModal {
+    width: 725px;
+    height: 600px;
+    background-color: #fff;
+    border-radius: 10px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1001;
+    padding-top: 50px;
+    display: none;
+}
+.itemDetailModal > .itemDetailModalTop {
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid red; */
+    padding: 0 10px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT {
+    display: flex;
+    /* border: 1px solid red; */
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR{
+    display: flex;
+    gap: 10px;
+    /* border: 1px solid red; */
+    flex: 1;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR > img{
+    width: 100px;
+    border-radius: 10px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR > div{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR > div > .span1{
+    font-size: 20px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR > div > .span2{
+    font-size: 12px;
+    color: #777;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTR > div > .span3{
+    font-size: 10px;
+    color: #777;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopT > .itemDetailModalTopTL{
+    width: 40%;
+    /* border: 1px solid red; */
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    height: 100px;
+    position: relative;
+}
+.itemDetailModal > .itemDetailModalTop .weakDay{
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    width: 100%;
+    height: 0px;
+    border-radius: 10px;
+    color: #777;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+.itemDetailModal > .itemDetailModalTop .weakDay > div{
+    width: calc(100% / 7);
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div {
+    width: 30%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > input {
+    display: none;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > label {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > label > .iUp {
+    display: none;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > #workTimeCheckBox:checked + label > .iDown {
+    display: none;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > #workTimeCheckBox:checked + label > .iUp {
+    display: block;
+}
+.itemDetailModal > .itemDetailModalTop > .itemDetailModalTopTB > div > .beGray {
+    color: #777;
+}
+.itemDetailModal > .itemDetailModalBot {
+    /* border: 1px solid blue; */
+    overflow: auto;
+    height: 390px;
+    font-family: iranSans;
+}
+/* .itemDetailModal > .itemDetailModalBot > div {
+    border: 1px solid red;
+} */
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT {
+    /* height: 120px; */
+    /* border: 1px solid red; */
+    display: flex;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTR {
+    width: 180px;
+    /* height: 100%; */
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 8px;
+    gap: 10px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTR > .itemDetailModalBotTRB {
+    font-size: 10px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTR  img {
+    width: 20px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTR > .itemDetailModalBotTRT {
+    font-size: 24px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTL {
+    /* height: 100%; */
+    /* border: 1px solid blue; */
+    flex: 1;
+    display: flex;
+
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTL > .itemDetailModalBotTL1 {
+    width: 150px;
+    /* border: 1px solid red; */
+    direction: ltr;
+    display: flex;
+    flex-direction: column-reverse;
+
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTL > .itemDetailModalBotTL1 img {
+    width: 15px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTL > .itemDetailModalBotTL2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotT > .itemDetailModalBotTL > .itemDetailModalBotTL2 > div {
+    background-color: #ccc;
+    width: 90%;
+    height: 2px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div {
+    /* border: 1px solid red; */
+    border-radius: 10px;
+    font-size: 14px;
+    padding: 4px 0px;
+    background-color: #eee;
+    position: relative;
+    width: 200px;
+    height: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div > label {
+    position: relative;
+    z-index: 10;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div > div {
+    position: absolute;
+    top: 2px;
+    right: 8px;
+    width: 50%;
+    height: 90%;
+    /* border: 1px solid red; */
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div > input:checked + label {
+    color: var(--green);
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div > #detailRadio1:checked ~ div {
+    right: 2px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM > div > div > #detailRadio2:checked ~ div {
+    right: 97px;
+}
+.itemDetailModal > .itemDetailModalBot > .itemDetailModalBotM  div > input {
+    display: none;
+}
+.itemDetailModalBot > .itemDetailModalBotB {
+    height: auto;
+}
+.itemDetailModalBotBItem{
+    /* border: 1px solid green; */
+    display: flex;
+    padding: 8px 20px;
+    gap: 10px;
+    border-bottom: 1px solid #ccc;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemR{
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    width: 180px;
+    gap: 8px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemR img{
+    width: 15px;
+    position: relative;
+    top: 2px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemR > .itemDetailModalBotBItemRRate {
+    border: 1px solid #ddd;
+    width: 30px;
+    padding: 1px 4px;
+    border-radius: 4px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL {
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL > .itemDetailModalBotBItemLDeli{
+    display: flex;
+    gap: 10px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL > .itemDetailModalBotBItemLDeli > span{
+    background-color: rgb(231, 230, 230);
+    color: #444;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL > .itemDetailModalBotBItemLAnswer{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL > .itemDetailModalBotBItemLAnswer > span{
+    color: var(--pink);
+}
+.itemDetailModalBotBItem >
+  .itemDetailModalBotBItemL > .itemDetailModalBotBItemLAnswer > p{
+    font-size: 12px;
+}
+                                        /*PRODUCT MODAL */
+.productDetailModal {
+    width: 700px;
+    height: auto;
+    background-color: #fff;
+    border-radius: 10px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1001;
+    padding: 50px 10px 0 10px;
+    display: none;
+    /* border: 1px solid red; */
+    font-family: iranSans;
+}
+.productDetailModal > .productDetailModalContainer {
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.productDetailModal > .productDetailModalContainer > .productDetailModalTop {
+    /* border: 1px solid blue; */
+    display: flex;
+    padding: 2px 16px;
+    gap: 20px;
+}
+.productDetailModal > .productDetailModalContainer > .productDetailModalTop > img {
+    width: 280px;
+    border-radius: 10px;
+}
+.productDetailModal > .productDetailModalContainer > .productDetailModalTop > .productDetailModalTopL {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL > .productDetailModalTopLT {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLT  img {
+    width: 15px;
+    position: relative;
+    top: 3px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLT:nth-child(1)  {
+    font-size: 18px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLT > .span2  {
+    font-size: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLM {
+    font-size: 14px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 4px;
+    border-radius: 8px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div > span {
+    font-size: 12px;
+    padding: 4px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div > div {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    height: 30px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div > div > .productDetailModalDis {
+    /* border: 1px solid red; */
+    background-color: rgb(255, 229, 234);
+    color: var(--pink);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 16px;
+    height: 30px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div > div > div {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > div > div > div > .span1 {
+    text-decoration: line-through;
+    font-size: 13px;
+    color: #777;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >
+   div > div > div > .span2 {
+    font-size: 14px;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem > span {
+    border: 1px solid #ddd;
+    color: var(--pink);
+    padding: 5px;
+    width: 100px;
+    text-align: center;
+    height: 20px;
+    font-size: 14px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem:hover > span {
+    color: #fff;
+    background-color: var(--pink);
+    border: 0 none;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem:hover {
+    background-color: rgb(250, 244, 244);
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalBot {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer{ 
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    user-select: none;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer > span:not(.span3){ 
+    cursor: pointer;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer > .span1{ 
+    padding: 6px 8px;
+    border-radius: 20px;
+    /* display: none; */
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer > .span1:hover{ 
+    background-color: #eee;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer > .span2{ 
+    color: var(--pink);
+    /* border: 1px solid #ccc; */
+    padding: 9px 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px 1px #ccc;
+    text-align: center;
+    line-height: 7px;
+    display: none;
+}
+.productDetailModal > .productDetailModalContainer >
+ .productDetailModalTop > .productDetailModalTopL >
+  .productDetailModalTopLB > .productDetailModalTopLBItem >.valueContainer > .span4{ 
+    color: var(--pink);
+    font-size: 18px;
+    /* border: 1px solid #ccc; */
+    /* padding: 0 12px; */
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px 1px #ccc;
+}
+
+
+
+
+
+
+
+
+                                           /* SEARCHMODAL */
+.searchModal {
+    width: 465px;
+    height: auto;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translate(-57%, 0%);
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 8px 0; */
+    color: #222;
+    font-family: iranSans;
+}
+.searchModal > .searchModalMore {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-top: 5px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    overflow: hidden;
+}
+.searchModal > .searchModalMore > div {
+    width: 100%;
+
+}
+.searchModal > .searchBox {
+    width: 96%;
+    height: 50px;
+    min-width: 400px;
+    background-color: rgb(235, 237, 240);
+    border-radius: 10px;
+    color: #ccc;
+    font-size: 20px;
+    padding: 0 10px;
+    border: 1px solid #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.searchModal > .searchBox > #xmark{
+    display: none;
+}
+.searchModal > .searchBox > input {
+    border: 0 none;
+    width: 90%;
+    margin-left: 10px;
+    height: 45px;
+    outline: none;
+    background-color: transparent;
+    font-size: 16px;
+    font-family: iranSans;
+    color: #101010;
+}
+.searchModal  .searchTitle {
+    width: 94%;
+    margin: auto;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+}
+.searchModal  .searchRes {
+    border-bottom: 1px solid #ccc;
+    display: none;
+    margin-top: 10px;
+}
+.searchModal .searchRes > .searchResItems {
+    width: 94%;
+    margin: auto;
+    padding: 20px 0;
+}
+.searchModal .searchRes > .searchResItems > .searchResItem > span {
+    margin-right: 20px;
+}
+.searchModal  .searchTitle  .searchTitleSpan {
+    color: var(--green);
+    cursor: pointer;
+}
+.searchModal .searchProducts {
+    padding: 10px 0;
+    display: none;
+    flex-direction: column;
+}
+.searchModal .searchProducts> .searchProductsItems > .searchProductsItem {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 10px;
+}
+.searchModal .searchProducts> .searchProductsItems > .searchProductsItem:first-child {
+    border-bottom: 1px solid #ccc;
+}
+.searchModal .searchProducts> .searchProductsItems > .searchProductsItem > .searchProductsItemTop {
+    display: flex;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem > .searchProductsItemTop > img {
+    width: 70px;
+    border-radius: 10px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemTop > .searchProductsItemInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-right: 20px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemTop > .searchProductsItemInfo > .span1 {
+    font-size: 13px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemTop > .searchProductsItemInfo > .span2 {
+    font-size: 10px;
+    color: #777;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemBot {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemBot > span {
+    font-size: 12px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemBot > div > .span1 {
+    font-size: 13px;
+    color: var(--pink);
+    padding: 6px;
+    background-color: rgba(222, 91, 163, 0.281);
+    border-radius: 4px;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemBot > div > .span2 {
+    font-size: 10px;
+    color: #777;
+    text-decoration: line-through;
+}
+.searchModal  .searchProducts> .searchProductsItems > .searchProductsItem >
+ .searchProductsItemBot > div > .span3 {
+    font-size: 14px;
+}
+.searchModal  .searchHint {
+    text-align: center;
+    padding: 10px 0;
+    display: none;
+}
+.searchModal  .searchHistory {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #eee;
+    gap: 5px;
+}
+.searchModal  .searchHistory > .searchHistoryItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 15px;
+}
+.searchModal  .searchHistory > .searchHistoryItem:hover {
+    cursor: pointer;
+    background-color: rgba(232, 226, 226, 0.366);
+}
+.searchModal  .searchHistory > .searchHistoryItem > div {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    /* border: 1px solid red; */
+}
+.searchModal  .searchHistory > .searchHistoryItem > i {
+    font-size: 13px;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    line-height: 25px;
+    border-radius: 20px;
+}
+.searchModal  .searchHistory > .searchHistoryItem > i:hover {
+    background-color: rgba(223, 129, 129, 0.64);
+}
+                                            /* CLEAR CART MODAL */
+.clearCartModal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    width: 450px;
+    height: 120px;
+    z-index: 1100;
+    border-radius: 15px;
+    padding: 10px; 
+    font-size: 18px;
+    line-height: 40px;
+    display: none;
+}
+.clearCartModal > div {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.clearCartModal > div > span {
+    /* background-color: #fff; */
+    border-radius: 10px;
+    padding: 10px;
+    width: 190px;
+    text-align: center;
+    cursor: pointer;
+}
+.clearCartModal > div > span:nth-child(2) {
+    background-color: var(--pink);
+    color: #fff;
+}
+.clearCartModal > div > span:nth-child(1) {
+    background-color: #eee;
+    color: #222;
+}
+
+                                             /* RECEIPT MODAL */
+
+.receiptModal{
+    width: 400px;
+    height: 100%;
+    background-color: #fff;
+    /* border: 1px solid red; */
+    position: fixed;
+    top: 0;
+    left: -70%;
+    visibility: hidden;
+    padding: 20px;
+    z-index: 1000;
+    transition: 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    overflow-y: auto;
+}
+.receiptModal > .span1 {
+    align-self: flex-start;
+    color: #444;
+    font-family: iranSans;
+    font-size: 14px;
+}
+.receiptModal > .receiptModalItems {
+    border: 1px solid #ddd;
+    /* height: 100px; */
+    width: 98%;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem {
+    border-bottom: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* column-gap: 70px; */
+    height: 55px;
+    /* border: 1px solid red; */
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop > img{
+    width: 50px;
+    /* border: 1px solid red; */
+    border-radius: 6px;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop > .span1{
+    /* border: 1px solid red; */
+    font-size: 14px;
+    position: relative;
+    left: 100px;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop > .span2{
+    font-size: 10px;
+    color: #777;
+    position: relative;
+    left: 100px;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemMid{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 133, 66, 0.06);
+    padding: 6px;
+    border-radius: 4px;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemMid > .span1{
+    font-size: 11px;
+    font-family: traffic;
+    color: #777;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemMid > .span2{
+    color: var(--green);
+    font-size: 12px;
+    cursor: pointer;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemBot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    gap: 5px;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemBot > div{
+    background-color: #eee;
+    width: 170px;
+    padding: 3px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;    
+    cursor: pointer;
+}
+.receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemBot > div i{
+    color: #777;
+}
+.receiptModal > .receiptModalBtn {
+    /* border: 1px solid #eee; */
+    padding: 15px 10px;
+    border-radius: 30px;
+    color: var(--green);
+    box-shadow: 0 0 10px 1px #ccc;
+}
+.receiptModal > .receiptModalBtn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 4px 1px #ccc;
+}
+                                                /* MORERECEIPT MODAL */
+.moreReceiptModal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 380px;
+    height: 450px;
+    border-radius: 10px;
+    background-color: #fff;
+    font-family: iranSans;
+    display: none;
+    z-index: 1000;
+}
+.moreReceiptModal > h4 {
+    padding-right: 15px;
+    font-size: 18px;
+}
+.moreReceiptModal > span {
+    padding-right: 15px;
+    font-size: 14px;
+}
+.moreReceiptModal > .moreReceiptModalDetail {
+    font-size: 12px;
+    padding-top: 50px;
+}
+.moreReceiptModal .span2,
+.moreReceiptModal .span4,
+.moreReceiptModal .span6,
+.moreReceiptModal .span8,
+.moreReceiptModal .span10,
+.moreReceiptModal .span12 {
+    float: left;
+    padding-left: 15px;
+}
+.moreReceiptModal .span1,
+.moreReceiptModal .span3,
+.moreReceiptModal .span5,
+.moreReceiptModal .span7,
+.moreReceiptModal .span9,
+.moreReceiptModal .span11 {
+    padding-right: 15px;
+}
+.moreReceiptModal .hr {
+    visibility: hidden;
+}
+.moreReceiptModal .hr1 {
+    margin: 10px 0;
+    color: #eee;
+    border-width: 1px;
+}
+.moreReceiptModal .span9,
+.moreReceiptModal .span10 {
+    color: var(--pink);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

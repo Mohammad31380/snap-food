@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="./style/main.css" />
+    <link rel="stylesheet" href="./style/font.css" />
+    <link rel="stylesheet" href="./style/header.css" />
+    <link rel="stylesheet" href="./style/content.css" />
+    <link rel="stylesheet" href="./style/content2.css" />
+    <link rel="stylesheet" href="./style/content3.css">
+    <link rel="stylesheet" href="./style/content4.css">
+    <link rel="stylesheet" href="./style/footer.css" />
+    <link rel="stylesheet" href="./style/modal.css">
+    <link rel="stylesheet" href="./style/responsiv.css">
+    <title>اسنپ فود | سفارش آنلاین غذا از</title>
+    <link rel="shortcut icon" type="image/png" href="./assets/favicon.png" />
+  </head>
+  <body>
+
+    <header>
+      <div class="topHeader">
+        <div class="topHeaderR">
+            <div id="logoSnap" class="logo">
+                <img src="./assets/2.PNG" alt="">
+              </div>
+              <div class="address">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>طبرستان، بلوار دکتر بهشتی (خزر)، قبل از سه راه طبرستان،</span>
+                <i id="chevron" class="fa-solid fa-chevron-down"></i>
+              </div>
+        </div>
+        <div id="fakeSearchBox" class="searchBox">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span id="fakeSearchBoxValue">جست‌وجو در اسنپ فود</span>
+        </div>
+        <div class="topHeaderL">
+            <div id="searchIcon" class="searchIcon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="userD">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <div id="receipt" class="receipt">
+                <i class="fa-solid fa-receipt"></i>
+                <span>سفارش ها</span>
+            </div>
+        </div>
+      </div>
+      <div id="botHeader" class="botHeader">
+        <div class="botHeaderContainer">
+          <div class="botHeaderItem" >
+            <img src="./assets/desktop_1_603508bf202d8_img_st_food.png" alt="" />
+            <span>رستوران</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_4_603508a14ab73_img_st_supermarket.png" alt="" />
+            <span>سوپرمارکت</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_2_603508b330711_img_st_cafe.png" alt="" />
+            <span>کافه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_3_603508a95b9be_img_st_sweet.png" alt=""/>
+            <span>شیرینی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_5_60350898c61b5_img_st_bakery.png"
+              alt=""
+            />
+            <span>نانوایی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_6_6035088cbcde4_img_st_fruit.png" alt="" />
+            <span>میوه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_11_603507afc9a32_img_st_meat.png" alt="" />
+            <span>پروتئین</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_8_6035087b463a3_img_st_icecream.png"
+              alt=""
+            />
+            <span>آبمیوه بستنی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_7_60350883d6e43_img_st_nut.png" alt="" />
+            <span>آجیل</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_9_603b811b1d540_img_st_other2.png"
+              alt=""
+            />
+            <span>سایر</span>
+          </div>
+        </div>
+        
+      </div>
+    </header>
+
+    <div id="appLocate" class="appLocate">
+      <span id="snapBtn" class="snap">
+        <span class="snap1">اسنپ‌ فود</span>
+        <span class="snap2">></span>
+      </span>
+      <span id="resBtn" class="res">
+        <span id="res1" class="res1"></span>
+        <span class="res2">></span>
+      </span>
+      <span class="pro">
+        <span id="pro1" class="pro1"></span>
+      </span>
+    </div>
+
+    <div id="content1" class="content">
+
+      <div class="catTittle">دسته بندی ها</div>
+      <div id="pageOneCategories" class="categories">
+        <div class="category">
+          <img src="./assets/irani.png" alt="">
+          <span>ایرانی
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/fastfood.png" alt="">
+          <span>فست‌ فود
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/kebab.png" alt="">
+          <span>کباب
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/pizza.png" alt="">
+          <span>پیتزا
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/new_burger.png" alt="">
+          <span>برگر
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/sandwich.png" alt="">
+          <span>ساندویچ
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/fried.png" alt="">
+          <span>سوخاری
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/pasta.png" alt="">
+          <span>پاستا
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/salad.png" alt="">
+          <span>سالاد
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/sea.png" alt="">
+          <span>دریایی
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/international.png" alt="">
+          <span>بین الملل
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+        <div class="category">
+          <img src="./assets/guilan.png" alt="">
+          <span>گیلانی
+            <i class="fa-solid fa-chevron-left"></i>
+          </span>
+        </div>
+
+      </div>
+
+      <div class="SliderTittle">تازه‌ها در اسنپ‌فود</div>
+      <div class="slider">
+        <div id="sliderContainer1" class="sliderContainer"></div>
+        <div id="newInSfRBtn" class="sliderBtn rightBtn">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div id="newInSfLBtn" class="sliderBtn leftBtn">
+          <i class="fa-solid fa-chevron-left"></i>
+        </div>
+      </div>
+
+      <div class="SliderTittle">برترین‌ها</div>
+      <div class="slider">
+        <div class="sliderContainer"></div>
+        <div id="bestSliderLeft" class="sliderBtn leftBtn">
+          <i class="fa-solid fa-chevron-left"></i>
+        </div>
+        <div id="bestSliderRight" class="sliderBtn rightBtn">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+      </div>
+
+      <div class="SliderTittle">دارای تخفیف</div>
+      <div class="slider">
+        <div class="sliderContainer"></div>
+        <div id="disSliderLeft" class="sliderBtn leftBtn">
+          <i class="fa-solid fa-chevron-left"></i>
+        </div>
+        <div id="disSliderRight" class="sliderBtn rightBtn">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+      </div>
+
+      <div class="apps">
+        <div class="appsR">
+          <span class="span1">اپلیکیشن اسنپ‌فود</span>
+          <p>با اپلیکیشن اسنپ‌فود به راحتی و با چند کلیک ساده می‌توانید رستوران‌ها، کافه‌ها،
+             شیرینی‌فروشی‌ها و سوپرمارکت‌های نزدیک خودتان را
+              جست‌و‌جو کرده و از تجربه سفارش آسان از اسنپ‌فود لذت ببرید.</p>
+          <div class="telNumber">
+            <span>برای دریافت لینک دانلود اپلیکیشن، شماره موبایلتان رو وارد کنید </span>
+            <div class="">
+              <input type="tel" placeholder="09*********">
+              <span>دریافت لینک</span>
+            </div>
+          </div>
+          <div class="iapps">
+            <div class="iapp">
+              <span class="span1">دریافت از</span>
+              <span class="span2">مایکت</span>
+              <img src="" alt="">
+            </div>
+            <div class="iapp">
+              <span class="span1">دریافت از</span>
+              <span class="span2">بازار</span>
+              <img src="" alt="">
+            </div>
+            <div class="iapp">
+              <span class="span1">دریافت نسخه iosاز</span>
+              <span class="span2">سیب اپ</span>
+              <img src="" alt="">
+            </div>
+            <img src="./assets/iapps.svg" alt="">
+          </div>
+        </div>
+        <img src="./assets/img_app_mockup@2x.png" alt="">
+      </div>
+
+      <div class="work">
+        <div class="workR">
+          <span class="span1">صاحب کسب و کار هستید؟</span>
+          <span class="span2">با اسنپ فود کسب و کارتان را آنلاین کنید و فروشتان را افزایش دهید.</span>
+          <button>
+            <i class="fa-solid fa-store"></i>
+            ثبت نام فروشندگان
+          </button>
+        </div>
+        <img src="./assets/vendor_pic.png" alt="">
+      </div>
+    </div>
+
+    <div id="content2" class="content">
+      <div class="botHeader">
+        <div class="botHeaderContainer">
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_1_603508bf202d8_img_st_food.png" alt="" />
+            <span>رستوران</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_4_603508a14ab73_img_st_supermarket.png" alt="" />
+            <span>سوپرمارکت</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_2_603508b330711_img_st_cafe.png" alt="" />
+            <span>کافه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_3_603508a95b9be_img_st_sweet.png" alt=""/>
+            <span>شیرینی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_5_60350898c61b5_img_st_bakery.png"
+              alt=""
+            />
+            <span>نانوایی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_6_6035088cbcde4_img_st_fruit.png" alt="" />
+            <span>میوه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_11_603507afc9a32_img_st_meat.png" alt="" />
+            <span>پروتئین</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_8_6035087b463a3_img_st_icecream.png"
+              alt=""
+            />
+            <span>آبمیوه بستنی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_7_60350883d6e43_img_st_nut.png" alt="" />
+            <span>آجیل</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_9_603b811b1d540_img_st_other2.png"
+              alt=""
+            />
+            <span>سایر</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="container">
+          <div class="rightContent">
+            <div id="rightContentCat" class="rightContentCat">
+              <!-- <div class="">
+                <span>
+                  <img src="" alt="">
+                  همه دسته‌بندی‌ها</span>
+                <i class="fa-solid fa-chevron-left"></i>
+              </div> -->
+            </div>
+            <div id="rightContentCat2" class="rightContentCat none">
+              <!-- <div class="">
+                <span>
+                  <img src="" alt="">
+                  همه دسته‌بندی‌ها</span>
+                <i class="fa-solid fa-chevron-left"></i>
+              </div> -->
+            </div>
+            <div class="rightContentPrice">
+              کلاس قیمتی
+              <div class="rightContentPriceC">
+                <input id="p1" type="radio" name="priceBox" checked>
+                <label for="p1">همه</label>
+                <input id="p2" type="radio" name="priceBox">
+                <label for="p2">اقتصادی</label>
+                <input id="p3" type="radio" name="priceBox">
+                <label for="p3">متوسط</label>
+                <input id="p4" type="radio" name="priceBox">
+                <label for="p4">گران</label>
+                <div class="test"></div>
+              </div>
+            </div>
+            <div class="rightContentFilter">
+                <div class="rightContentFilterItem">
+                  <span>دارای کوپن</span>
+                  <input id="ch1" type="checkbox">
+                  <label for="ch1"></label>
+                </div>
+                <div class="rightContentFilterItem">
+                  <span>دارای تخفیف</span>
+                  <input id="ch2" type="checkbox">
+                  <label for="ch2"></label>
+                </div>
+                <div class="rightContentFilterItem">
+                  <span>ارسال اکسپرس</span>
+                  <input id="ch3" type="checkbox">
+                  <label for="ch3"></label>
+                </div>
+                <div class="rightContentFilterItem">
+                  <span>فودپرو</span>
+                  <input id="ch4" type="checkbox">
+                  <label for="ch4"></label>
+                </div>
+            </div>
+          </div>
+          <div id="leftContent" class="leftContent"></div>
+      </div>  
+    </div>
+
+    <div id="content3" class="content">
+      <div class="rightContent">
+        <div id="rightContentT" class="rightContentT">
+          <!-- <div class="rightContentTD">
+            <img src="./assets/19Icon.png" alt="">
+            <div class="">
+              <span class="sapn1">
+                <img src="./assets/star.png" alt="">
+                4.1</span>
+              <span class="sapn2">مرغ کنتاکی (KFC)</span>
+            </div>
+          </div>
+          <button>
+            <i></i>
+            <span>اطلاعات و نظرات</span>
+          </button> -->
+        </div>
+        <div id="rightContentB" class="rightContentB">
+          <!-- <input id="1" type="radio" name="box" checked>
+          <a href="#"><label for="1">aaaa</label></a> -->
+        </div>
+      </div>
+      <div id="midContent" class="midContent">
+        <!-- <h3>پر‌طرفدارها</h3>
+        <div class="midContentItems">
+          <div class="midContentI">
+            <div class="midContentIT">
+              <div class="midContentITR">
+                <span class="sapn1">فیله استریپس نرمال</span>
+                <span class="span2">۴ تکه فیله، سیب زمینی، سالاد کلم، نان بروچن، نوشابه قوطی</span>
+              </div>
+              <div class="midContentITL">
+                <img src="./assets/01hot.jpg" alt="">
+              </div>
+            </div>
+            <div class="midContentIB">
+              <div class="midContentIBI">
+                <div class="midContentIBR">
+                  <span class="span1">item1</span>
+                  <span class="sapn2">item2</span>
+                </div>
+                <div class="midContentIBL">ali</div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+      <div class="leftContent">
+        <div class="leftContentT">
+          <input id="left1" type="radio" name="leftBox">
+          <div class="leftContentT1">
+            <i class="fa-solid fa-clock"></i>
+            <span class="fullFlex">دریافت در سریع‌ترین زمان ممکن</span>
+            <label for="left1"><i class="fa-solid fa-chevron-down"></i></label>
+          </div>
+          <input id="left2" type="radio" name="leftBox">
+          <div class="leftContentT2">
+            <div class="leftContentT2T">
+              <i class="fa-solid fa-clock"></i>
+              <span class="fullFlex">زمان دریافت سفارش</span>
+              <label for="left2"><i class="fa-solid fa-chevron-up"></i></label>
+            </div>
+            <div class="leftContentT2M">
+              <span class="circle"></span>
+              <div class="fullFlex">
+                <span class="sapn1">سریع‌ترین زمان ممکن</span>
+                <span class="sapn2">ارسال سریع بعد از ثبت سفارش</span>
+              </div>
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div class="leftContentT2B">
+              <span class="circle"></span>
+              <span class="fullFlex">زمان دیگر</span>
+            </div>
+          </div>
+        </div>
+        <div id="leftContentM" class="leftContentM">
+          <!-- <i class="fa-solid fa-person-running"></i>
+          <span>اسنپ اکسپرس</span>
+          <span>تومان10900</span> -->
+        </div>
+        <div id="emptyCart" class="emptyCart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>سبد خرید شما خالی است!</span>
+        </div>
+        <div id="leftContentB" class="leftContentB">
+          <div class="leftContentB1">
+            <span id="cattNumber" class="span1"></span>
+            <span id="clearCart" class="span2"><i class="fa-solid fa-trash"></i></span>
+          </div>
+          <div class="leftContentBM">
+            <div id="leftContentBb2" class="leftContentB2">
+              <!-- <div class="leftContentB2Item">
+                <h3>پیتزا مارگاریتا آمریکایی دو نفره (۲۷ سانتی متری)</h3>
+                <div class="leftContentB2ItemD">
+                  <div class="leftContentB2ItemDRight">
+                    <span>%15</span>
+                    <div class="">
+                      <span class="span1">15455</span>
+                      <span class="span2">41541</span>
+                    </div>
+                  </div>
+                  <div class="leftContentB2ItemDLeft">
+                    <span id="deletFromCat" class="span1 none"><i class="fa-solid fa-trash"></i></span>
+                    <span id="decrease" class="span2"><i class="fa-solid fa-minus"></i></span>
+                    <span id="productNumber" class="span3">1</span>
+                    <span id="increase" class="span4">+</span>
+                  </div>
+                </div>
+              </div> -->
+            </div>
+            <div class="leftContentB3">
+              <div class="">
+                <span>مجموع</span>
+                <span id="firstPriceTotal"></span>
+              </div>
+              <div class="">
+                <span>هزینه ارسال</span>
+                <span id="delPrice"></span>
+              </div>
+              <div class="">
+                <span>سود شما از این خرید</span>
+                <span id="profit"></span>
+              </div>
+            </div>
+            <div class="leftContentB4">
+              <span>قابل پرداخت</span>
+              <span id="totalPrice"></span>
+            </div>
+          </div>
+          <div class="leftContentB5">
+            <span id="bookCart">ثبت سفارش</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="content4" class="content">
+      <div class="botHeader">
+        <div class="botHeaderContainer">
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_1_603508bf202d8_img_st_food.png" alt="" />
+            <span>رستوران</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_4_603508a14ab73_img_st_supermarket.png" alt="" />
+            <span>سوپرمارکت</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_2_603508b330711_img_st_cafe.png" alt="" />
+            <span>کافه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_3_603508a95b9be_img_st_sweet.png" alt=""/>
+            <span>شیرینی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_5_60350898c61b5_img_st_bakery.png"
+              alt=""
+            />
+            <span>نانوایی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_6_6035088cbcde4_img_st_fruit.png" alt="" />
+            <span>میوه</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_11_603507afc9a32_img_st_meat.png" alt="" />
+            <span>پروتئین</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_8_6035087b463a3_img_st_icecream.png"
+              alt=""
+            />
+            <span>آبمیوه بستنی</span>
+          </div>
+          <div class="botHeaderItem">
+            <img src="./assets/desktop_7_60350883d6e43_img_st_nut.png" alt="" />
+            <span>آجیل</span>
+          </div>
+          <div class="botHeaderItem">
+            <img
+              src="./assets/desktop_9_603b811b1d540_img_st_other2.png"
+              alt=""
+            />
+            <span>سایر</span>
+          </div>
+        </div>
+      </div>
+      <div id="content4Items" class="container">
+        <!-- <div class="searchedItem">
+          <span class="span1">پیتزا پوپو</span>
+          <span class="span2">پیک فروشندگان رایگان</span>
+          <img src="./assets/06shen.jpeg" alt="">
+          <div class="">
+            <img src="./assets/star.png" alt="">
+            <span class="span3">4.5</span>
+            <span class="span4">(39نظر)</span>
+          </div>
+          <span class="span5">پیتزاشسیزشس شیرینی‌فروشی‌ها</span>
+          <div class="">
+            <span class="span6">10</span>
+            <span class="span7">178200تومان</span>
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+    <div id="modalBg" class="modalBg modal"></div>
+
+    <div id="itemDetailModal" class="itemDetailModal modal">
+      <div class="itemDetailModalTop">
+        <div class="itemDetailModalTopT">
+          <div class="itemDetailModalTopTR">
+            <img id="itemDetailModalTopTRImg" src="" alt="">
+            <div class="">
+              <span id="itemDetailModalName" class="span1"></span>
+              <sapn id="itemDetailModalCatTittle" class="span2"></sapn>
+              <span class="span3">
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="itemDetailModalAddress"></span>
+              </span>
+            </div>
+          </div>
+          <div class="itemDetailModalTopTL"></div>
+        </div>
+        <div class="itemDetailModalTopTB">
+          <div class="itemDetailModalTopTBR">
+            <i class="fa-solid fa-clock  beGray"></i>
+            <span class="beGray">ساعت کاری</span>
+            <input type="checkbox" name="" id="workTimeCheckBox">
+            <label for="workTimeCheckBox">
+              <span id="itemDetailModalSituation">باز</span>
+              <span id="itemDetailModalWorkTime"></span>
+              <i class="fa-solid fa-chevron-down iDown  beGray"></i>
+              <i class="fa-solid fa-chevron-up iUp  beGray"></i>
+            </label>
+          </div>
+          <div class="itemDetailModalTopTBM">
+            <i class="fa-solid fa-money-check-dollar beGray"></i>
+            <span class="beGray">شیوه‌های پرداخت</span>
+            <span id="itemDetailModalPay"></span>
+          </div>
+          <div class="itemDetailModalTopTBL">
+            <i class="fa-solid fa-shopping-cart beGray"></i>
+            <span class="beGray">حداقل سبد خرید</span>
+            <span id="itemDetailModalLowP"> ۸۰,۰۰۰ تومان</span>
+          </div>
+        </div>
+        <div id="weakDay" class="weakDay">
+          <div class="weakDayItem">
+            <span class="sapn1">شنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">یکشنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">دوشنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">سه‌شنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">چهارشنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">پنجشنبه</span>
+            <span id="wwDay"></span>
+          </div>
+          <div class="weakDayItem">
+            <span class="sapn1">جمعه</span>
+            <span id="wwDay"></span>
+          </div>
+        </div>
+      </div>
+      <div class="itemDetailModalBot">
+        <div class="itemDetailModalBotT">
+          <div class="itemDetailModalBotTR">
+            <div class="itemDetailModalBotTRT">
+              <img src="./assets/star.png" alt="">
+              <span id="itemDetailModalBotRate"></span>
+            </div>
+            <div id="itemDetailModalBotC" class="itemDetailModalBotTRB">
+              
+            </div>
+          </div>
+          <div class="itemDetailModalBotTL">
+            <div class="itemDetailModalBotTL1">
+              <div class="">
+                <img src="./assets/star.png" alt="">
+              </div>
+              <div class="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+              </div>
+              <div class="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+              </div>
+              <div class="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+              </div>
+              <div class="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+                <img src="./assets/star.png" alt="">
+              </div>
+            </div>
+            <div class="itemDetailModalBotTL2">
+              <div class=""></div>
+              <div class=""></div>
+              <div class=""></div>
+              <div class=""></div>
+              <div class=""></div>
+            </div>
+          </div>
+        </div>
+        <div class="itemDetailModalBotM">
+          <h4>نظرات کاربران</h4>
+          <div class="">
+            <span>به ترتیب</span>
+            <div class="">
+              <input id="detailRadio1" type="radio" name="detailRadio" checked>
+              <label for="detailRadio1">جدیدترین</label>
+              <input id="detailRadio2" type="radio" name="detailRadio">
+              <label for="detailRadio2">مرتبط‌ترین</label>
+              <div class="test"></div>
+            </div>
+          </div>
+        </div>
+        <div id="itemDetailModalBotB" class="itemDetailModalBotB">
+          <!-- <div class="itemDetailModalBotBItem">
+            <div class="itemDetailModalBotBItemR">
+              <div class="itemDetailModalBotBItemRName">معصومه</div>
+              <div class="itemDetailModalBotBItemRDate"> آذر ۱۴۰۲</div>
+              <div class="itemDetailModalBotBItemRRate">
+                <img src="./assets/star.png" alt="">
+                ۴
+              </div>
+            </div>
+            <div class="itemDetailModalBotBItemL">
+              <div class="itemDetailModalBotBItemLComent">همه چی خوب بود، به جز دوغ قوطی که به جاش لیموناد ارسال کردند!</div>
+              <div class="itemDetailModalBotBItemLDeli">
+                <span>ali</span>
+                <span>mmd</span>
+              </div>
+              <div class="itemDetailModalBotBItemLAnswer">
+                <span>پاسخ اسنپ‌فود</span>
+                <p>معصومه اعلایی عزیز، از همراهی شما سپاس‌گزاریم و خوشحالیم که نظرتان را با ما در میان گذاشتید. مورد ذکرشده بررسی می‌شود.</p>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <div id="productDetailModal" class="productDetailModal modal">
+      <div class="productDetailModalContainer">
+        <div class="productDetailModalTop">
+          <img id="productDetailModalImg" src="" alt="">
+          <div class="productDetailModalTopL">
+            <div class="productDetailModalTopLT">
+              <span id="productDetailModalName"></span>
+              <span id="" class="span2">
+                <img src="./assets/star.png" alt="">
+                  <span id="productDetailModalRate"></span>
+              </span>
+            </div>
+            <div id="productDetailModalDetail" class="productDetailModalTopLM"></div>
+            <div id="productDetailModalTopLB" class="productDetailModalTopLB">
+              <!-- <div class="productDetailModalTopLBItem">
+                <div class="">
+                  <span id="productDetailModalSize">one sikh</span>
+                  <div class="">
+                    <span id="productDetailModalDis">10%</span>
+                    <div class="">
+                      <span id="productDetailModalprice1" class="span1">90000</span>
+                      <span id="productDetailModalprice2" class="span2">81000</span>
+                    </div>
+                  </div>
+                </div>
+                <span>افزودن</span>
+              </div> -->
+            </div>
+          </div>
+        </div>
+        <div id="nazarat" class="">نظرات کاربران</div>
+        <div id="productDetailModalBot" class="productDetailModalBot">
+          <!-- <div class="itemDetailModalBotBItem">
+            <div class="itemDetailModalBotBItemR">
+              <div class="itemDetailModalBotBItemRName">معصومه</div>
+              <div class="itemDetailModalBotBItemRDate"> آذر ۱۴۰۲</div>
+              <div class="itemDetailModalBotBItemRRate">
+                <img src="./assets/star.png" alt="">
+                ۴
+              </div>
+            </div>
+            <div class="itemDetailModalBotBItemL">
+              <div class="itemDetailModalBotBItemLComent">همه چی خوب بود، به جز دوغ قوطی که به جاش لیموناد ارسال کردند!</div>
+              <div class="itemDetailModalBotBItemLDeli">
+                <span>ali</span>
+                <span>mmd</span>
+              </div>
+              <div class="itemDetailModalBotBItemLAnswer">
+                <span>پاسخ اسنپ‌فود</span>
+                <p>معصومه اعلایی عزیز، از همراهی شما سپاس‌گزاریم و خوشحالیم که نظرتان را با ما در میان گذاشتید. مورد ذکرشده بررسی می‌شود.</p>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <div id="searchModal" class="searchModal modal">
+      <div id="searchBox" class="searchBox">
+        <i id="xmark" class="fa-solid fa-circle-xmark"></i>
+        <i id="glass" class="fa-solid fa-magnifying-glass"></i>
+        <input name="1" id="searchBar" type="search" />
+      </div>
+      <div id="searchModalMore" class="searchModalMore">
+        <div id="searchHistory" class="searchHistory">
+          <!-- <div class="searchHistoryItem">
+            <div class="">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+              <span>ada</span>
+            </div>
+            <i class="fa-solid fa-x"></i>
+          </div> -->
+        </div>
+        <div id="searchRes" class="searchRes">
+          <div class="searchTitle">
+            <span>فروشگاه‌ها</span>
+            <span id="searchResMore" class="searchTitleSpan">
+              <span id="searchResLength">مشاهده همه (۱)</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </span>
+          </div>
+          <div class="searchResItems">
+            <div class="searchResItem">
+              <i class="fa-solid fa-home"></i>
+              <span id="searchResFirstItemName"></span>
+            </div>
+          </div>
+        </div>
+        <div id="searchProducts" class="searchProducts">
+          <div class="searchTitle">
+            <span>محصولات</span>
+            <span id="searchProductsMore" class="searchTitleSpan">
+              <span id="searchProductLength"></span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </span>
+          </div>
+          <div id="searchProductsItems" class="searchProductsItems">
+            <!-- <div class="searchProductsItem">
+              <div class="searchProductsItemTop">
+                <img src="./assets/01hot.jpg" alt="">
+                <div class="searchProductsItemInfo">
+                  <span class="span1">پیتزاشسیزشس</span>
+                  <span class="span2"> یسشیشسی شس</span>
+                </div>
+              </div>
+              <div class="searchProductsItemBot">
+                <span>
+                  پیک فروشنده رایگان
+                </span>
+                <div class="searchProductsItemPrice">
+                  <span class="span1">10</span>
+                  <span class="span2">2525415</span>
+                  <span class="span3">15415</span>
+                </div>
+              </div>
+            </div> -->
+          </div>
+        </div>
+        <div id="searchHint" class="searchHint">
+          عبارت مورد نظر خود را وارد کنید
+        </div>
+      </div>
+    </div>
+
+    <div id="clearCartModal" class="clearCartModal modal">
+      آیا از حذف سبد خرید مطمئن هستید؟
+      <div class="">
+        <span id="cancelClearCartBtn">انصراف</span>
+        <span id="clearCartBtn">حذف سبد</span>
+      </div>
+    </div>
+
+    <div id="receiptModal" class="receiptModal">
+      <span class="span1">سفارش‌های پیشین</span>
+      <div id="receiptModalItems" class="receiptModalItems">
+        <!-- <div class="receiptModalItem">
+          <div class="receiptModalItemTop">
+            <img src="./assets/02Icon.jpg" alt="">
+            <span class="span1">فست‌ فرصت‌های</span>
+            <span class="span2">ساعت سه‌شنبه 1656</span>
+          </div>
+          <div class="receiptModalItemMid">
+            <span class="span1">نظرتان را درباره این سفارش به اشتراک بگذارید.</span>
+            <span class="span2">ثبت نظر</span>
+          </div>
+          <div class="receiptModalItemBot">
+            <div class="receiptModalItemBotLeft">
+              <i class="fa-solid fa-circle-exclamation"></i>
+              <span>مشاهده فاکتور</span>
+            </div>
+            <div class="receiptModalItemBotRight">
+              <i class="fa-solid fa-rotate"></i>
+              <span>سفارش مجدد</span>
+            </div>
+          </div>
+        </div> -->
+      </div>
+      <div class="receiptModalBtn">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <span>مشاهده همه سفارش ها</span>
+      </div>
+    </div>
+    <div id="modalBg2" class="modalBg"></div>
+    <div id="moreReceiptModal" class="moreReceiptModal modal">
+      <h4>فاکتور سفارش</h4>
+      <span id="moreReceiptModalResName"></span>
+      <div id="moreReceiptModalDetail" class="moreReceiptModalDetail">
+        <!-- <span class="span1">گولاخ</span>
+        <span class="span2">۲۹۹,۰۰۰ تومان</span>
+        <hr class="hr1"> -->
+      </div>
+        <span class="span5">جمع کل</span>
+        <span id="moreReceiptModalTotalPrice" class="span6"></span>
+        <hr class="hr">
+        <span class="span7">هزینه ارسال</span>
+        <span id="moreReceiptModalDeli" class="span8"></span>
+        <hr class="hr">
+        <span class="span9">تخفیف</span>
+        <span id="moreReceiptModalBenefit" class="span10"></span>
+        <hr class="hr1">
+        <span class="span11">مجموع</span>
+        <span id="moreReceiptModalPaid" class="span12"></span>
+    </div>
+
+    <footer>
+      <div class="footer1">
+          <img src="./assets/2.PNG" alt="">
+        <div class="">
+          <span class="span1">اسنپ‌فود</span>
+          <span class="span2">تجربه سفارش غذا، از زودفود تا اسنپ‌فود</span>
+          <ul class="">
+            <li class=""><i class="fa-brands fa-twitter"></i></li> 
+            <li><i class="fa-brands fa-telegram"></i></li> 
+            <li><i class="fa-brands fa-linkedin"></i></li> 
+            <li><i class="fa-brands fa-instagram"></i></li> 
+            <li><i class="fa-brands fa-video"></i></li> 
+          </ul>
+        </div>
+      </div>
+      <div class="footer2">
+        <a href="#">درباره اسنپ‌فود</a>
+        <a href="#">فرصت‌های شغلی</a>
+        <a href="#">وبلاگ</a>
+        <a href="#">قوانین سایت</a>
+        <a href="#">حریم خصوصی</a>
+        <a href="#">ثبت نام فروشندگان</a>
+      </div>
+      <div class="footer3">
+        <a href="#">تماس با اسنپ‌فود</a>
+        <a href="#">پرسش‌های متداول</a>
+        <a href="#">ثبت شکایات</a>
+        <a href="#">اپلیکیشن موبایل</a>
+      </div>
+      <div class="footer4">
+        <img src="./assets/senf.png" alt="">
+      </div>
+    </footer>
+    <script src="./script/db.js"></script>
+    <script src="./script/main.js"></script>
+  </body>
+</html>

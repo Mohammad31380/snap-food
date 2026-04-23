@@ -1,0 +1,85 @@
+
+footer {
+    /* width: 100%; */
+    /* height: 200px; */
+    background-color: var(--footer);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 50px 40px;
+    /* border: 1px solid red; */
+
+}
+footer > div {
+    padding: 10px;
+}
+
+footer > div:not(.footer1) {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 12px;
+}
+footer > .footer1 {
+    width: 25%;
+    min-width: 350px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+footer > div  ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+footer > div  a{
+    text-decoration: none;
+    color: var(--gray);
+}
+footer > .footer1 > img {
+    width: 75px;
+    /* border: 1px solid red; */
+    position: relative;
+    bottom: 20px;
+    left: 10px;
+}
+footer > .footer1 > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer > .footer1 > div > .span1 {
+    font-size: 22px;
+    color: var(--pink);
+}
+footer > .footer1 > div > .span2 {
+    font-size: 12px;
+    color: var(--gray);
+}
+footer > .footer1 > div > ul {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+footer > .footer1 > div > ul > li {
+    /* border: 1px solid red; */
+    background-color: #fff;
+    font-size: 20px;
+    padding: 0px 11px;
+    border-radius: 50px;
+    box-shadow: 0px 0px 20px 0px #ccc;
+    color: #666;
+}
+footer > .footer1 > div > ul > li > i {
+    line-height: 40px;
+}
+footer > .footer4 {
+    min-width: 150px;
+    width: 15%;
+    align-items: flex-end;
+}
+footer > .footer4 > img {
+    width: 70px;
+}

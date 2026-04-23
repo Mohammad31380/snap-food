@@ -1,0 +1,191 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1500px) {
+    #content3 {
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 1460px) {
+    #content2 > .container{
+        width: 100%;
+    }
+    #content1 {
+        width: 94%;
+    }
+
+}
+@media only screen and (max-width: 1280px) {
+    #content1 > .categories {
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
+        /* gap: 10px; */
+    }
+    #content2 > .container > .leftContent{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #content2 > .container > .rightContent{
+        width: 40%;
+    }
+    #content4 > .container {
+        width: auto;
+    }
+}
+@media only screen and (max-width: 1200px) {
+    #content4 > .container {
+        width: auto;
+        flex-wrap: wrap;
+    }
+}
+@media only screen and (max-width: 1040px) {
+    #content2 > .container > .rightContent{
+        width: 35%;
+    }
+}
+@media only screen and (max-width: 960px) {
+    header > .topHeader > .searchBox {
+        display: none;
+    }
+    header > .topHeader > .topHeaderL > .searchIcon {
+        display: block;
+    }
+    header > .topHeader > .topHeaderR {
+        width: 70%;
+    }
+    #content1 > .categories {
+        grid-template-rows: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        /* gap: 10px; */
+    }
+    #content1 > .work > img {
+        display: none;
+    }
+    #content1 > .work > .workR {
+        width: 100%;
+    }
+    #content1 > .apps > img {
+        display: none;
+    }
+    #content1 > .apps > .appsR {
+        width: 100%;
+    }
+    #content2 > .container > .rightContent{
+        width: 60%;
+    }
+    #content2 > .container > .leftContent{
+        grid-template-columns: repeat(1, 1fr);
+        margin: auto;
+    }
+    #content2 > .container > .leftContent > .item{
+        width: 100%;
+    }
+    #content3 {
+        /* display: none; */
+        flex-wrap: wrap;
+    }
+    #content3 > .leftContent {
+        width: 100%;
+        position: relative;
+        padding-bottom: 100px;
+    }
+    #content3 > .rightContent {
+        width: 40%;
+        padding-bottom: 400px;
+    }
+    #content3 > .rightContent > .rightContentB {
+        align-items: flex-start;
+    }
+    #content3 > .midContent {
+        width: 50%;
+        padding-bottom: 100px;
+    }
+    #content3 > .midContent > .midContentItems > .midContentI {
+        width: 100%;
+    }
+    .receiptModal{
+        width: 300px;
+    }
+    .receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop{
+        column-gap: 70px;
+    }
+    .searchModal {
+        width: 400px;
+    }
+    .searchModal > .searchBox {
+        min-width: 370px;
+    }
+    .productDetailModal  {
+        width: 350px;
+    }
+    .productDetailModal > .productDetailModalContainer > .productDetailModalTop {
+        flex-direction: column;
+    }
+    .productDetailModal > .productDetailModalContainer > .productDetailModalTop > img {
+        margin: auto;
+    }
+}
+@media only screen and (max-width: 600px) {
+    header > .topHeader > .topHeaderR > .logo {
+        display: none;
+    }
+    #content1 > .categories {
+        grid-template-rows: repeat(6, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+        /* gap: 10px; */
+    }
+    #content2 > .container {
+        flex-wrap: wrap;
+    }
+    #content2 > .container > .rightContent{
+        width: 96%;
+    }
+    #content3 > .rightContent {
+        width: 100%;
+        position: relative;
+        padding-bottom: 0;
+    }
+    #content3 > .midContent {
+        width: 100%;
+    }
+    .receiptModal{
+        width: 280px;
+    }
+    .receiptModal > .receiptModalItems > .receiptModalItem > .receiptModalItemTop{
+        column-gap: 90px;
+    }
+    .searchModal {
+        width: 320px;
+    }
+    .searchModal > .searchBox {
+        min-width: 270px;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    #content1 > .work{
+        max-height: 1000px;
+    }
+    #content1 > .apps{
+        max-height: 1500px;
+    }
+    footer > .footer1 {
+        width: auto;
+        min-width: 100px;
+    }
+}
+
+
+
+
+
